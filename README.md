@@ -12,8 +12,6 @@ The objective is to transform raw customer data into actionable business insight
 
 ## Dashboard Preview
 
-## Dashboard Preview
-
 ![Customer Behavior Dashboard](https://github.com/user-attachments/assets/f4e8f27e-54c5-4a76-bf4d-11c190a08f26)
 
 
